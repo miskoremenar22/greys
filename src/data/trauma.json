@@ -1,0 +1,200 @@
+[
+  {
+    "type": "trauma",
+    "number": 1,
+    "blue": "PAGER",
+    "red": "BOMB"
+  },
+  {
+    "type": "trauma",
+    "number": 2,
+    "blue": "SCRUB CAP",
+    "red": "SHOOTING"
+  },
+  {
+    "type": "trauma",
+    "number": 3,
+    "blue": "HEART",
+    "red": "BAILEY"
+  },
+  {
+    "type": "trauma",
+    "number": 4,
+    "blue": "BURNS",
+    "red": "WEDDING"
+  },
+  {
+    "type": "trauma",
+    "number": 5,
+    "blue": "LUNGS",
+    "red": "BABY"
+  },
+  {
+    "type": "trauma",
+    "number": 6,
+    "blue": "WHEELCHAIR",
+    "red": "NURSE"
+  },
+  {
+    "type": "trauma",
+    "number": 7,
+    "blue": "LEG FRACTURE",
+    "red": "SEIZURE"
+  },
+  {
+    "type": "trauma",
+    "number": 8,
+    "blue": "SKALPEL",
+    "red": "APPENDIX"
+  },
+  {
+    "type": "trauma",
+    "number": 9,
+    "blue": "OR",
+    "red": "ELEVATOR"
+  },
+  {
+    "type": "trauma",
+    "number": 10,
+    "blue": "ARIZONA",
+    "red": "ALZHEIMER"
+  },
+  {
+    "type": "trauma",
+    "number": 11,
+    "blue": "MEREDITH",
+    "red": "MORFIN"
+  },
+  {
+    "type": "trauma",
+    "number": 12,
+    "blue": "SKIN",
+    "red": "DOG"
+  },
+  {
+    "type": "trauma",
+    "number": 13,
+    "blue": "TRAUMA ROOM",
+    "red": "MASK"
+  },
+  {
+    "type": "trauma",
+    "number": 14,
+    "blue": "BLOOD",
+    "red": "FISHING"
+  },
+  {
+    "type": "trauma",
+    "number": 15,
+    "blue": "HOSPITAL",
+    "red": "MOTHER"
+  },
+  {
+    "type": "trauma",
+    "number": 16,
+    "blue": "RAIN",
+    "red": "INTUBATION"
+  },
+  {
+    "type": "trauma",
+    "number": 17,
+    "blue": "TEST",
+    "red": "SISTERS"
+  },
+  {
+    "type": "trauma",
+    "number": 18,
+    "blue": "ENGAGEMENT",
+    "red": "BOKI"
+  },
+  {
+    "type": "trauma",
+    "number": 19,
+    "blue": "MAGGIE",
+    "red": "ELLIS GREY"
+  },
+  {
+    "type": "trauma",
+    "number": 20,
+    "blue": "MRI",
+    "red": "DRUGS"
+  },
+  {
+    "type": "trauma",
+    "number": 21,
+    "blue": "CODE BLUE",
+    "red": "TEQUILA"
+  },
+  {
+    "type": "trauma",
+    "number": 22,
+    "blue": "SCAR",
+    "red": "INTERN"
+  },
+  {
+    "type": "trauma",
+    "number": 23,
+    "blue": "PAUL STADLER",
+    "red": "BREATH"
+  },
+  {
+    "type": "trauma",
+    "number": 24,
+    "blue": "STOMACH",
+    "red": "CHART"
+  },
+  {
+    "type": "trauma",
+    "number": 25,
+    "blue": "JACKSON",
+    "red": "TUMOR"
+  },
+  {
+    "type": "trauma",
+    "number": 26,
+    "blue": "OWEN",
+    "red": "VAJAYAY"
+  },
+  {
+    "type": "trauma",
+    "number": 27,
+    "blue": "MUSCLE",
+    "red": "LION"
+  },
+  {
+    "type": "trauma",
+    "number": 28,
+    "blue": "HEAD CT",
+    "red": "STETHOSCOPE"
+  },
+  {
+    "type": "trauma",
+    "number": 29,
+    "blue": "DENNY DUQUETTE",
+    "red": "DANCE IT OUT"
+  },
+  {
+    "type": "trauma",
+    "number": 30,
+    "blue": "BRAIN",
+    "red": "CHASING CARS"
+  },
+  {
+    "type": "trauma",
+    "number": 31,
+    "blue": "HEARTATTACK",
+    "red": "LIVER"
+  },
+  {
+    "type": "trauma",
+    "number": 32,
+    "blue": "RESEARCH",
+    "red": "IV FLUID"
+  },
+  {
+    "type": "trauma",
+    "number": 33,
+    "blue": "ON CALL ROOM",
+    "red": "FERRY BOATS"
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "type": 18,
+    "number": 1,
+    "question": "WHAT IS THE LARGEST ORGAN IN THE HUMAN BODY?",
+    "answer": "SKIN"
+  },
+  {
+    "type": 18,
+    "number": 2,
+    "question": "WHICH TYPE OF BLOOD VESSEL CARRIES BLOOD AWAY FROM THE HEART?",
+    "answer": "ARTERIES"
+  },
+  {
+    "type": 18,
+    "number": 3,
+    "question": "WHICH BONE IS THE LONGEST IN THE HUMAN BODY?",
+    "answer": "FEMUR - steh. kosť"
+  },
+  {
+    "type": 18,
+    "number": 4,
+    "question": "WHAT IS THE MAIN FUNCTION OF THE LUNGS?",
+    "answer": "To exchange oxygen and carbon dioxide"
+  },
+  {
+    "type": 18,
+    "number": 5,
+    "question": "WHAT DOES CPR STAND FOR?",
+    "answer": "Cardiopulmonary resuscitation"
+  },
+  {
+    "type": 18,
+    "number": 6,
+    "question": "WHAT IS THE SMALLEST BONE IN THE HUMAN BODY?",
+    "answer": "The stapes (ear)"
+  },
+  {
+    "type": 18,
+    "number": 7,
+    "question": "WHAT IS THE TERM FOR A BROKEN BONE?",
+    "answer": "A fracture"
+  },
+  {
+    "type": 18,
+    "number": 8,
+    "question": "WHICH ORGAN PRODUCES INSULIN?",
+    "answer": "The pancreas"
+  },
+  {
+    "type": 18,
+    "number": 9,
+    "question": "HOW MANY BONES ARE IN THE ADULT HUMAN BODY?",
+    "answer": "206"
+  },
+  {
+    "type": 18,
+    "number": 10,
+    "question": "WHAT IS THE PRIMARY FUNCTION OF RED BLOOD CELLS?",
+    "answer": "They carry oxygen throughout the body"
+  },
+  {
+    "type": 18,
+    "number": 11,
+    "question": "WHICH PART OF THE EYE CONTROLS THE AMOUNT OF LIGHT THAT ENTERS?",
+    "answer": "The pupil"
+  },
+  {
+    "type": 18,
+    "number": 12,
+    "question": "WHICH BODY PART HELPS YOU MAINTAIN BALANCE?",
+    "answer": "The inner ear"
+  },
+  {
+    "type": 18,
+    "number": 13,
+    "question": "WHAT IS A BIOPSY?",
+    "answer": "Small sample of tissue is removed for testing"
+  },
+  {
+    "type": 18,
+    "number": 14,
+    "question": "WHAT IS AN ANTIBIOTIC USED FOR?",
+    "answer": "Infections"
+  },
+  {
+    "type": 18,
+    "number": 15,
+    "question": "WHAT IS SALINE DRIP USED FOR? (fyzio roztok)",
+    "answer": "To hydrate"
+  },
+  {
+    "type": 18,
+    "number": 16,
+    "question": "WHAT IS VITAMIN A IMPORTANT FOR?",
+    "answer": "Good vision & immunity"
+  },
+  {
+    "type": 18,
+    "number": 17,
+    "question": "WHAT IS THE FUNCTION OF IRON IN THE BODY?",
+    "answer": "It helps carry oxygen in the blood"
+  },
+  {
+    "type": 18,
+    "number": 18,
+    "question": "WHERE ARE THE MOST COMMON TUMORS LOCATED IN?",
+    "answer": "Breasts / Lungs"
+  }
+]

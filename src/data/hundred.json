@@ -1,0 +1,602 @@
+[
+  {
+    "type": 100,
+    "number": 1,
+    "question": "WHO CAME UP WITH THE NICKNAME \"MC DREAMY\"?",
+    "answer": "CRISTINA"
+  },
+  {
+    "type": 100,
+    "number": 2,
+    "question": "HOW MANY TIMES DID DEREK AND MEREDITH OFFICIALLY BREAK UP?",
+    "answer": "TWICE"
+  },
+  {
+    "type": 100,
+    "number": 3,
+    "question": "WHEN DID DEREK AND MEREDITH FINALLY TIE THE KNOT?",
+    "answer": "SEASON 7"
+  },
+  {
+    "type": 100,
+    "number": 4,
+    "question": "NAME 3 MEREDITH'S BIOLOGICAL SISTERS:",
+    "answer": "LEXIE, MAGGIE, MOLLY"
+  },
+  {
+    "type": 100,
+    "number": 5,
+    "question": "NAME 3 MEREDITH'S KIDS:",
+    "answer": "ZOLA, BAILEY, ELLIS"
+  },
+  {
+    "type": 100,
+    "number": 6,
+    "question": "HOW LONG IS THE VERY FIRST SHIFT IN FIRST EPISODE?",
+    "answer": "48 HOURS"
+  },
+  {
+    "type": 100,
+    "number": 7,
+    "question": "WHO CHOOSES GEORGE TO PERFORM THE FIRST SURGERY?",
+    "answer": "DR. BURKE"
+  },
+  {
+    "type": 100,
+    "number": 8,
+    "question": "WHAT IS WRONG WITH MEREDITH'S FIRST PATIENT?",
+    "answer": "MYSTERIOUS SEIZURES"
+  },
+  {
+    "type": 100,
+    "number": 9,
+    "question": "WHAT WAS THE NAME OF MEREDITH'S FIRST PATIENT?",
+    "answer": "KATIE BRYCE"
+  },
+  {
+    "type": 100,
+    "number": 10,
+    "question": "WHAT WAS IZZIE DOING BEFORE SURGERY?",
+    "answer": "MODELING"
+  },
+  {
+    "type": 100,
+    "number": 11,
+    "question": "WHAT IS THE ONLY REASON TO WAKE UP DR. BAILEY?",
+    "answer": "IF PATIENT IS DYING"
+  },
+  {
+    "type": 100,
+    "number": 12,
+    "question": "HOW MANY INTERNS WERE AT GRACE MEMORIAL ON THE FIRST DAY?",
+    "answer": "4"
+  },
+  {
+    "type": 100,
+    "number": 13,
+    "question": "WHICH WOMAN WAS FIRST WHO GETS PREGNANT?",
+    "answer": "CRISTINA YANG"
+  },
+  {
+    "type": 100,
+    "number": 14,
+    "question": "WHO FAILS THEIR INTERN EXAM?",
+    "answer": "G. O'MALLEY"
+  },
+  {
+    "type": 100,
+    "number": 15,
+    "question": "WHO IS RESPONSIBLE FOR THE SHOOTING?",
+    "answer": "GARY CLARK"
+  },
+  {
+    "type": 100,
+    "number": 16,
+    "question": "WHO WINS THE HARPER AVERY AWARD IN SEASON 14?",
+    "answer": "MEREDITH"
+  },
+  {
+    "type": 100,
+    "number": 17,
+    "question": "WHO BECOMES CHIEF RESIDENT IN SEASON 4?",
+    "answer": "APRIL KEPNER"
+  },
+  {
+    "type": 100,
+    "number": 18,
+    "question": "WHAT IS MEREDITH'S DOG'S NAME?",
+    "answer": "DOC"
+  },
+  {
+    "type": 100,
+    "number": 19,
+    "question": "WHO IS WITH BAILEY WHEN SHE DELIVERS HER BABY?",
+    "answer": "G. O'MALLEY"
+  },
+  {
+    "type": 100,
+    "number": 20,
+    "question": "WHAT IS ON DEREK'S SCRUB CAP?",
+    "answer": "FERRY BOATS"
+  },
+  {
+    "type": 100,
+    "number": 21,
+    "question": "WHICH ONE OF THE ORIGINAL INTERNS GETS SHOT DURING THE SHOOTING?",
+    "answer": "ALEX KAREV"
+  },
+  {
+    "type": 100,
+    "number": 22,
+    "question": "WHERE DOES CALLIE MOVE TO?",
+    "answer": "NEW YORK"
+  },
+  {
+    "type": 100,
+    "number": 23,
+    "question": "HOW DOES ADELE WEBBER DIE?",
+    "answer": "ALZHEIMER'S"
+  },
+  {
+    "type": 100,
+    "number": 24,
+    "question": "WHO ORIGINALLY PROPOSED THE IDEA FOR THE FREE CLINIC?",
+    "answer": "BAILEY"
+  },
+  {
+    "type": 100,
+    "number": 25,
+    "question": "WHY DOES DR. RIGGS LEAVE?",
+    "answer": "TO BE WITH MEGAN HUNT"
+  },
+  {
+    "type": 100,
+    "number": 26,
+    "question": "WHO WON SPARKLE PAGER?",
+    "answer": "MEREDITH"
+  },
+  {
+    "type": 100,
+    "number": 27,
+    "question": "WHICH CHARACTER WAS SHOT FIRST DURING THE HOSPITAL SHOOTING EPISODE?",
+    "answer": "REED"
+  },
+  {
+    "type": 100,
+    "number": 28,
+    "question": "WHO SUGGESTED RENAMING THE HOSPITAL TO GREY SLOAN MEMORIAL?",
+    "answer": "JACKSON AVERY"
+  },
+  {
+    "type": 100,
+    "number": 29,
+    "question": "WHAT PROCEDURE DID THE DOCTORS SKIP WHILE TREATING DEREK BEFORE HE DIED?",
+    "answer": "A HEAD CT"
+  },
+  {
+    "type": 100,
+    "number": 30,
+    "question": "WHAT IS JO WILSON'S REAL NAME?",
+    "answer": "BROOKE"
+  },
+  {
+    "type": 100,
+    "number": 31,
+    "question": "WHAT DID TEDDY AND OWEN NAME THEIR DAUGHTER?",
+    "answer": "ALLISON"
+  },
+  {
+    "type": 100,
+    "number": 32,
+    "question": "WHO AMPUTATED ARIZONA ROBINS' LEG AFTER THE PLANE CRASH?",
+    "answer": "ALEX KAREV"
+  },
+  {
+    "type": 100,
+    "number": 33,
+    "question": "WHAT ANIMAL IZZIE SAVE ON A PARKING LOT?",
+    "answer": "A DEER"
+  },
+  {
+    "type": 100,
+    "number": 34,
+    "question": "HOW MANY BARBIE HEADS DID THE PATIENT SWALLOW?",
+    "answer": "10"
+  },
+  {
+    "type": 100,
+    "number": 35,
+    "question": "WHAT SPECIALITY DID APRIL WANT AS AN INTERN?",
+    "answer": "PLASTICS"
+  },
+  {
+    "type": 100,
+    "number": 36,
+    "question": "WHAT SPECIALITY DID JACKSON WANT AS AN INTERN?",
+    "answer": "CARDIO"
+  },
+  {
+    "type": 100,
+    "number": 37,
+    "question": "HOW MANY CHILDREN HAD THE MAN WHO BEAT MEREDITH IN THE 12TH SERIES?",
+    "answer": "TWO"
+  },
+  {
+    "type": 100,
+    "number": 38,
+    "question": "WHAT IS OWEN'S SISTER'S NAME?",
+    "answer": "MEGAN HUNT"
+  },
+  {
+    "type": 100,
+    "number": 39,
+    "question": "WHY DID NATHAN RIGGS COME TO THE HOSPITAL?",
+    "answer": "HE BROUGHT THE PATIENT"
+  },
+  {
+    "type": 100,
+    "number": 40,
+    "question": "WHAT IS NATHAN RIGGS'S SPECIALITY?",
+    "answer": "CARDIO"
+  },
+  {
+    "type": 100,
+    "number": 41,
+    "question": "WHO CONTROLLED MEREDITH'S NEURO FUNCTIONS AFTER SHE WAS BEATEN?",
+    "answer": "STEFANIE EDWARDS"
+  },
+  {
+    "type": 100,
+    "number": 42,
+    "question": "ON WHICH FLOOR ARE THE ORS?",
+    "answer": "FIRST"
+  },
+  {
+    "type": 100,
+    "number": 43,
+    "question": "WHY DID ALEX KAREV START WORKING AT THE CLINIC?",
+    "answer": "BECAUSE HE HIT DELUCA"
+  },
+  {
+    "type": 100,
+    "number": 44,
+    "question": "WHICH 3 DOCTORS WERE VISITING THE PATIENT IN PRISON?",
+    "answer": "BAILEY, ROBINS, WILSON"
+  },
+  {
+    "type": 100,
+    "number": 45,
+    "question": "WHO REPLACED MEREDITH AS CHIEF OF GENERAL WHILE SHE WAS SUSPENDED?",
+    "answer": "KEPNER"
+  },
+  {
+    "type": 100,
+    "number": 46,
+    "question": "WHO SAW THE BEAR IN THE FOREST?",
+    "answer": "ALEX KAREV"
+  },
+  {
+    "type": 100,
+    "number": 47,
+    "question": "HOW DID BEN WARREN ASK MIRANDA IF SHE WILL MARRY HIM?",
+    "answer": "A CROSSWORD PUZZLE"
+  },
+  {
+    "type": 100,
+    "number": 48,
+    "question": "WHEN DID NEW ORTHO GODS COME?",
+    "answer": "15. SEASON"
+  },
+  {
+    "type": 100,
+    "number": 49,
+    "question": "WHERE DID THE NEW PEDS SURGEON HAYS COME FROM?",
+    "answer": "SWITZERLAND"
+  },
+  {
+    "type": 100,
+    "number": 50,
+    "question": "WHAT IS THE NAME OF THE NEW ORTHO GODS WHO CAME TO GREY SLOAN?",
+    "answer": "NICO and LINK"
+  },
+  {
+    "type": 100,
+    "number": 51,
+    "question": "WHICH 3 DOCTORS SANG AND PLAYED GUITAR AT JOE'S?",
+    "answer": "DELUCA, WEBBER AND LINK"
+  },
+  {
+    "type": 100,
+    "number": 52,
+    "question": "WHAT FOOD DID ALTMAN AND KORACICK EAT WHEN THEY FIRST MET?",
+    "answer": "FRIES"
+  },
+  {
+    "type": 100,
+    "number": 53,
+    "question": "WHO HAD THE NEW YEAR'S PARTY IN THE 15TH SEASON?",
+    "answer": "ALEX AND JO"
+  },
+  {
+    "type": 100,
+    "number": 54,
+    "question": "WHERE DID CATHERINE FOX HAVE A TUMOR?",
+    "answer": "ON THE SPINE"
+  },
+  {
+    "type": 100,
+    "number": 55,
+    "question": "WHAT IS THE FIRST NAME OF BIOLOGICAL MOTHER JO?",
+    "answer": "VICKY"
+  },
+  {
+    "type": 100,
+    "number": 56,
+    "question": "WHAT IS AMELIA'S MIDDLE NAME?",
+    "answer": "FRANCIS"
+  },
+  {
+    "type": 100,
+    "number": 57,
+    "question": "WHICH 3 DOCTORS WE FIRED BY DOCTOR BAILEY FROM THE HOSPITAL?",
+    "answer": "KAREV, GREY, WEBBER"
+  },
+  {
+    "type": 100,
+    "number": 58,
+    "question": "WHAT COLOR WAS ANDREW DELUCA'S CLOTHES WHEN HE WAS TAKEN TO JAIL?",
+    "answer": "RED"
+  },
+  {
+    "type": 100,
+    "number": 59,
+    "question": "WHICH OF THE RESIDENTS WHO WERE INJURED AT THE BAR HAD BROKEN HEART SYNDROME?",
+    "answer": "LEVI SCHMITT"
+  },
+  {
+    "type": 100,
+    "number": 60,
+    "question": "WHAT IS NAME OF THE BOY BAILEY ADOPTED?",
+    "answer": "JOE"
+  },
+  {
+    "type": 100,
+    "number": 61,
+    "question": "WHAT IS THE NAME OF THE GIRL WHO THE PATIENT, BUT PRETENDED TO BE A RESIDENT?",
+    "answer": "TESS (DESMON) ANERSON"
+  },
+  {
+    "type": 100,
+    "number": 62,
+    "question": "WHAT IS THE FIRST NAME OF ANDREW DELUCA'S SISTER?",
+    "answer": "CARINA"
+  },
+  {
+    "type": 100,
+    "number": 63,
+    "question": "HOW MANY LETTERS DID ALEX KAREV WRITE FOR A GOODBYE?",
+    "answer": "4"
+  },
+  {
+    "type": 100,
+    "number": 64,
+    "question": "WHICH RESIDENT WALKED IN THE SNOWSTORM FOR LIVERS?",
+    "answer": "ANDREW DELUCA"
+  },
+  {
+    "type": 100,
+    "number": 65,
+    "question": "WHAT TATTOO DOES IZZIE STEVENS HAVE?",
+    "answer": "BUTTERFLY"
+  },
+  {
+    "type": 100,
+    "number": 66,
+    "question": "WHAT ARE ALEX'S CHILDREN CALLED?",
+    "answer": "ALEXIS and ELI"
+  },
+  {
+    "type": 100,
+    "number": 67,
+    "question": "WHERE DOES IZZIE LIVE?",
+    "answer": "IN KANSAS"
+  },
+  {
+    "type": 100,
+    "number": 68,
+    "question": "IN WHICH CITY DOES THE SHOW TAKE PLACE?",
+    "answer": "SEATTLE"
+  },
+  {
+    "type": 100,
+    "number": 69,
+    "question": "WHAT NICKNAME DID DEREK SHEPERD HAVE?",
+    "answer": "MC DREAMY"
+  },
+  {
+    "type": 100,
+    "number": 70,
+    "question": "HOW MANY KIDS DOES MEREDITH GREY HAVE?",
+    "answer": "3"
+  },
+  {
+    "type": 100,
+    "number": 71,
+    "question": "WHAT ARE THE NAMES OF MARK SLOAN'S 2 DAUGHTERS?",
+    "answer": "SLOAN, SOFIA"
+  },
+  {
+    "type": 100,
+    "number": 72,
+    "question": "WHAT WAS THE NAME OF MEREDITH AND DEREK'S DOG?",
+    "answer": "DOC !"
+  },
+  {
+    "type": 100,
+    "number": 73,
+    "question": "WHAT DISEASE DID GEORGE O'MALLEY GET FROM NURSE OLIVIA?",
+    "answer": "SYPHILIS"
+  },
+  {
+    "type": 100,
+    "number": 74,
+    "question": "WHAT IS CRISTINA'S AND MEREDITH'S DRINK OF CHOICE?",
+    "answer": "TEQUILA"
+  },
+  {
+    "type": 100,
+    "number": 75,
+    "question": "WHAT WAS THE NICKNAME OF MARK SLOAN?",
+    "answer": "MARK SLOAN"
+  },
+  {
+    "type": 100,
+    "number": 76,
+    "question": "WHO SAID: \"I HAVE 5 RULES MEMORIZE THEM.\" IN SEASON 1?",
+    "answer": "MIRANDA"
+  },
+  {
+    "type": 100,
+    "number": 77,
+    "question": "WHAT NICKNAME DOES MEREDITH GET FROM THE INTERNS?",
+    "answer": "MEDUSA"
+  },
+  {
+    "type": 100,
+    "number": 78,
+    "question": "WHICH CHARACTER HAS DYSLEXIA? (LEXIE FOUND OUT FROM THEIR FILES)",
+    "answer": "CRISTINA"
+  },
+  {
+    "type": 100,
+    "number": 79,
+    "question": "WHY DID EVERYONE GET HIGH IN SEASON 14?",
+    "answer": "COOKIES"
+  },
+  {
+    "type": 100,
+    "number": 80,
+    "question": "WHO WAS THE FIRST INTERN TO PERFORM A SOLO SURGERY AT SEATTLE GRACE HOSPITAL?",
+    "answer": "GEORGE"
+  },
+  {
+    "type": 100,
+    "number": 81,
+    "question": "WHO IS THE FIRST PERSON IZZIE TELLS THAT SHE HAS CANCER?",
+    "answer": "CRISTINA"
+  },
+  {
+    "type": 100,
+    "number": 82,
+    "question": "HOW MANY TIMES DOES CRISTINA GET PREGNANT?",
+    "answer": "2"
+  },
+  {
+    "type": 100,
+    "number": 83,
+    "question": "WHY WOULD BAILEY NOT GO INTO LABOR?",
+    "answer": "HER HUSBAND"
+  },
+  {
+    "type": 100,
+    "number": 84,
+    "question": "WHO DROPPED A KIDNEY IN SEASON 5?",
+    "answer": "MEREDITH"
+  },
+  {
+    "type": 100,
+    "number": 85,
+    "question": "WHERE DID MEREDITH DISPOSE OF HER MOTHER'S ASHES?",
+    "answer": "SCRUB ROOM"
+  },
+  {
+    "type": 100,
+    "number": 86,
+    "question": "WHO DOES CRISTINA ACCIDENTALLY STAB WITH EPI DURING SURGERY?",
+    "answer": "ALEX"
+  },
+  {
+    "type": 100,
+    "number": 87,
+    "question": "WHO SAID THE PANTIES ON THE BOARD WERE THEIRS IN SEASON 3?",
+    "answer": "CALLIE"
+  },
+  {
+    "type": 100,
+    "number": 88,
+    "question": "WHO QUIT THEIR JOB TO BECOME A FIREFIGHTER?",
+    "answer": "Ben Warren"
+  },
+  {
+    "type": 100,
+    "number": 89,
+    "question": "WHERE DID ALEX'S MOTHER WORK?",
+    "answer": "LIBRARY"
+  },
+  {
+    "type": 100,
+    "number": 90,
+    "question": "WHERE DID CRISTINA YANG MOVE TO?",
+    "answer": "SWITZERLAND"
+  },
+  {
+    "type": 100,
+    "number": 91,
+    "question": "WHICH CHARACTER SAID: \"PICK ME, CHOOSE ME, LOVE ME.\"?",
+    "answer": "Meredith"
+  },
+  {
+    "type": 100,
+    "number": 92,
+    "question": "WHO HAD HER EYEBROWS COMPLETELY WAXED OFF ON HER WEDDING DAY?",
+    "answer": "Cristina"
+  },
+  {
+    "type": 100,
+    "number": 93,
+    "question": "HOW MANY SISTERS DID DEREK HAVE?",
+    "answer": "4"
+  },
+  {
+    "type": 100,
+    "number": 94,
+    "question": "WHAT WAS DEREK'S FAVOURITE COLOUR?",
+    "answer": "Blue"
+  },
+  {
+    "type": 100,
+    "number": 95,
+    "question": "WHAT WAS GEORGE'S NICKNAME?",
+    "answer": "007"
+  },
+  {
+    "type": 100,
+    "number": 96,
+    "question": "WHAT WAS DEREK'S FAVOURITE SAYING BEFORE SURGERY?",
+    "answer": "It's a beautiful day..."
+  },
+  {
+    "type": 100,
+    "number": 97,
+    "question": "IN WHICH JOB DID DEREK REPLACE RICHARD?",
+    "answer": "Chief of surgery"
+  },
+  {
+    "type": 100,
+    "number": 98,
+    "question": "WHAT FELONY DID MEREDITH COMMIT?",
+    "answer": "Insurance fraud"
+  },
+  {
+    "type": 100,
+    "number": 99,
+    "question": "WHAT SHAPE IS THE BIRTHMARK ON GEORGE'S HAND? (HINT: TOWN)",
+    "answer": "Texas"
+  },
+  {
+    "type": 100,
+    "number": 100,
+    "question": "JOKER! A PLAYER OF YOUR CHOICE CAN COME UP WITH ANY QUESTION!",
+    "answer": "ANY QUESTION"
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "type": "internexam",
+    "number": 1,
+    "question": "HOW LONG DOES IT TAKE TO SCRUB IN?",
+    "options": [
+      "a) 4 min",
+      "b) 5 min",
+      "c) 6 min"
+    ],
+    "answer": "a) 4 min"
+  },
+  {
+    "type": "internexam",
+    "number": 2,
+    "question": "NAME 4 SPECIALITIES:",
+    "answer": ""
+  },
+  {
+    "type": "internexam",
+    "number": 3,
+    "question": "WHAT CODE DO YOU HAVE TO CALL, WHEN SOMEONE'S HEART STOPS?",
+    "answer": "CODE BLUE"
+  },
+  {
+    "type": "internexam",
+    "number": 4,
+    "question": "HOW MANY LITERS OF BLOOD DOES A HUMAN HAVE IN HIS BODY?",
+    "answer": "5"
+  }
+]
